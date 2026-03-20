@@ -28,7 +28,8 @@ ShareCare is a web platform for people living with diabetes. It combines two fea
 | Page | Description |
 |---|---|
 | [[Design Reference for Claude]] | Color tokens, layout patterns, component examples — read this before building any page |
-| [[User Stories]] | All 17 user stories with acceptance criteria across 5 epics |
+| [[Contributor Guide]] | Full onboarding guide for new contributors — git workflow, code rules, testing, PR checklist |
+| [[User Stories]] | All 18 user stories with acceptance criteria across 5 epics |
 | [[Sprint Log]] | What was delivered in each sprint |
 | [[Setup Guide]] | How to run the project locally |
 
@@ -53,6 +54,19 @@ ShareCare is a web platform for people living with diabetes. It combines two fea
 |---|---|
 | `master` | Development — triggers Vercel preview deployment |
 | `prod` | Production — triggers Vercel production deployment |
+
+All changes must go through a pull request. Direct pushes to `master` are not allowed. See [[Contributor Guide]] for the full workflow.
+
+---
+
+## Sprint Status
+
+| Sprint | Deliverable | Status |
+|---|---|---|
+| 1 | Firebase setup, authentication, CI/CD pipeline | ✅ Complete |
+| 2 | Medicine portal — patient side | ✅ Complete |
+| 3 | Pharmacy dashboard, order management, delivery preference | ✅ Complete |
+| 4 | Community feed, seed script, final deployment | 🔲 In Progress |
 
 ---
 
