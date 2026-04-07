@@ -75,10 +75,10 @@ All changes must go through a pull request. Direct pushes to `master` are not al
 
 | Section | Description |
 |---|---|
-| [[Unit Tests]] | Coverage of helper logic for auth, community, patient, and pharmacy |
-| [[Integration Tests]] | Cross‑module interactions (auth ↔ patient, pharmacy ↔ community, etc.) |
-| [[E2E Tests]] | Full workflows simulating real user journeys |
-| [[UAT Tests]] | Business acceptance criteria validation |
+| Unit Tests | Coverage of helper logic for auth, community, patient, and pharmacy |
+| Integration Tests | Cross‑module interactions (auth ↔ patient, pharmacy ↔ community, etc.) |
+| E2E Tests | Full workflows simulating real user journeys |
+| UAT Tests | Business acceptance criteria validation |
 
 ---
 
