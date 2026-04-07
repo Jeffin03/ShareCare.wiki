@@ -1,4 +1,4 @@
-# Unit Test Coverage
+# Unit Test 
 
 ## `auth.test.js`
 
@@ -103,7 +103,7 @@
 |                       | Unknown preference                                       | Empty string |
 
 ---
-# Integration Test Coverage
+# Integration Test 
 
 ## `integration.test.js`
 
@@ -127,7 +127,7 @@
 
 ---
 
-# End-to-End (E2E) Test Coverage
+# End-to-End (E2E) Test 
 
 ## `e2e.test.js`
 
@@ -153,7 +153,7 @@
 
 ---
 
-# User Acceptance Testing (UAT) Coverage
+# User Acceptance Testing (UAT) 
 
 ## `uat.test.js`
 
