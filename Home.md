@@ -31,7 +31,6 @@ ShareCare is a web platform for people living with diabetes. It combines two fea
 | [[Contributor Guide]] | Full onboarding guide for new contributors — git workflow, code rules, testing, PR checklist |
 | [[User Stories]] | All 18 user stories with acceptance criteria across 5 epics |
 | [[Sprint Log]] | What was delivered in each sprint |
-| [[Setup Guide]] | How to run the project locally |
 | [[Test Coverage]] | Documentation of Unit, Integration, E2E, and UAT tests |
 
 ---
