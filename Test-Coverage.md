@@ -1,4 +1,4 @@
-# Unit Test 
+# Unit Tests 
 
 ## `auth.test.js`
 
