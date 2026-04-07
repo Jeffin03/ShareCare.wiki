@@ -67,7 +67,7 @@ All changes must go through a pull request. Direct pushes to `master` are not al
 | 1 | Firebase setup, authentication, CI/CD pipeline | ✅ Complete |
 | 2 | Medicine portal — patient side | ✅ Complete |
 | 3 | Pharmacy dashboard, order management, delivery preference | ✅ Complete |
-| 4 | Community feed, seed script, final deployment | 🔲 In Progress |
+| 4 | Community feed, seed script, final deployment | ✅ Complete |
 
 ---
 
