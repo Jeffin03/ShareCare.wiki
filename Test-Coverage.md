@@ -1,3 +1,20 @@
+# 📋 Main Test Cases Overview
+
+| Test Area            | Key Scenarios                                                                 | Expected Outcome |
+|----------------------|-------------------------------------------------------------------------------|------------------|
+| **Authentication**   | Patient & Pharmacy sign-up validation, redirects, error handling              | Accounts created, redirected to correct dashboards, clear error messages |
+| **Input Validation** | Names, emails, passwords, roles, phone numbers, posts, medicines              | Invalid inputs flagged, valid inputs accepted |
+| **Community Module** | Post creation, category validation, helpful count, edit permissions           | Posts stored correctly, categories/icons mapped, helpful count formatted |
+| **Patient Workflow** | Request creation, medicine validation, cancellation, delivery preference       | Requests stored with status `pending`, errors shown for invalid medicines, delivery/pickup labels correct |
+| **Pharmacy Workflow**| Request handling, status updates, delivery preference                         | Status updated (`confirmed`, `ready`), consistent labels across patient & pharmacy views |
+| **Status Handling**  | Status labels and CSS classes across modules                                  | Consistent labels and styles, “Unknown” fallback for invalid statuses |
+| **Integration Flow** | Auth ↔ Patient, Auth ↔ Pharmacy, Patient ↔ Pharmacy, Community ↔ Auth          | Smooth data flow, role-based redirects, authenticated posting |
+| **Error Handling**   | Invalid inputs across modules                                                 | Appropriate error messages without breaking flow |
+| **Delivery Flow**    | Delivery vs pickup preference integrated across modules                       | Correct labels shown throughout workflow |
+| **E2E Journeys**     | Full patient & pharmacy lifecycle: sign-up → request → processing → delivery   | Seamless workflow, synchronized status updates |
+| **UAT Scenarios**    | Business acceptance: usability, reliability, stakeholder criteria             | Meets acceptance criteria, ready for deployment |
+
+
 # Unit Tests 
 
 ## `auth.test.js`
