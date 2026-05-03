@@ -1,4 +1,4 @@
-# ShareCare — Design Reference for Claude
+# ShareCare — Design Reference
 
 When building or editing any HTML page for this project, follow this design system exactly. Do not introduce new colors, fonts, or layout patterns.
 
