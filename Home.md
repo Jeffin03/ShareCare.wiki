@@ -27,7 +27,7 @@ ShareCare is a web platform for people living with diabetes. It combines two fea
 
 | Page | Description |
 |---|---|
-| [[Design Reference for Claude]] | Color tokens, layout patterns, component examples — read this before building any page |
+| [[Design Reference]] | Color tokens, layout patterns, component examples — read this before building any page |
 | [[Contributor Guide]] | Full onboarding guide for new contributors — git workflow, code rules, testing, PR checklist |
 | [[User Stories]] | All 18 user stories with acceptance criteria across 5 epics |
 | [[Sprint Log]] | What was delivered in each sprint |
